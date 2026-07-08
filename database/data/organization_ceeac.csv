@@ -1,0 +1,107 @@
+﻿code;label;type_code;parent_code;short_label
+CEEAC;"Communauté Économique des États de l'Afrique Centrale";communaute;;CEEAC
+COM-CEEAC;"Commission de la CEEAC";commission;CEEAC;Commission
+DPRES;"Présidence de la Commission";dept_institutionnel;COM-CEEAC;Présidence
+DVPRES;Vice-Présidence;dept_institutionnel;COM-CEEAC;Vice-Présidence
+DSG;"Secrétariat Général";dept_appui;COM-CEEAC;SG
+DAPPS;"Département Affaires politiques, Paix et Sécurité";dept_technique;COM-CEEAC;APPS
+DMCAEMF;"Département Marché commun, Affaires économiques, monétaires et financières";dept_technique;COM-CEEAC;MCAEMF
+DENRADR;"Département Environnement, Ressources naturelles, Agriculture et Développement rural";dept_technique;COM-CEEAC;ENRADR
+DATI;"Département Aménagement du territoire et Infrastructures";dept_technique;COM-CEEAC;ATI
+DPGDHS;"Département Promotion du genre, Développement humain et social";dept_technique;COM-CEEAC;PGDHS
+DPRES-CAB;"Cabinet du Président";cabinet;DPRES;"Cabinet Président"
+DPRES-CAB-DIRCAB;"Direction du Cabinet";direction;DPRES-CAB;"Direction Cabinet"
+DPRES-CAB-CONS;"Conseillers du Président";service;DPRES-CAB;Conseillers
+DPRES-CAB-SCOUR;"Service Courrier";service;DPRES-CAB;Courrier
+DPRES-CAB-BCJ;"Bureau du Conseiller Juridique";bureau;DPRES-CAB;BCJ
+DPRES-BCJ-SCADS;"Service Conventions, Accords et Documents solennels";service;DPRES-CAB-BCJ;SCADS
+DPRES-BCJ-SARC;"Service Affaires réglementaires et contentieuses";service;DPRES-CAB-BCJ;SARC
+DPRES-ACC;"Agence Comptable Centrale";structure_rattachee;DPRES;ACC
+DPRES-ACC-SCPT;"Service Comptabilité";service;DPRES-ACC;Comptabilité
+DPRES-ACC-SCPP;"Service Comptabilité des projets et programmes";service;DPRES-ACC;SCPP
+DPRES-ACC-SRT;"Service Recouvrement et Trésorerie";service;DPRES-ACC;SRT
+DPRES-AI;"Audit Interne";structure_rattachee;DPRES;AI
+DPRES-AI-SAI;"Service Audit Interne";service;DPRES-AI;SAI
+DPRES-AI-SAPP;"Service Audit des projets et programmes";service;DPRES-AI;SAPP
+DPRES-CFC;"Contrôle Financier Central";structure_rattachee;DPRES;CFC
+DPRES-CFC-SCF;"Service Contrôle Financier";service;DPRES-CFC;SCF
+DPRES-CFC-SCFPP;"Service Contrôle financier des programmes et projets";service;DPRES-CFC;SCFPP
+DPRES-BL;"Ensemble des Bureaux de Liaison";structure_rattachee;DPRES;"Bureaux de Liaison"
+DVPRES-CAB;"Cabinet du Vice-Président";cabinet;DVPRES;"Cabinet VP"
+DVPRES-CAB-DIRCAB;"Direction du Cabinet";direction;DVPRES-CAB;"Direction Cabinet VP"
+DVPRES-CAB-CHCAB;"Chef de Cabinet";service;DVPRES-CAB;"Chef Cabinet"
+DVPRES-CAB-CE;"Chargés d'études";service;DVPRES-CAB;"Chargés d'études"
+DSG-DCRPP;"Direction Communication, Relations publiques et Protocole";direction;DSG;DCRPP
+DSG-DCRPP-SCRP;"Service Communication et Relations publiques";service;DSG-DCRPP;SCRP
+DSG-DCRPP-CDA;"Centre de Documentation et des Archives";service;DSG-DCRPP;CDA
+DSG-DCRPP-SPC;"Service Protocole et Cérémonial";service;DSG-DCRPP;SPC
+DSG-DCRPP-STI;"Service Traduction et Interprétariat";service;DSG-DCRPP;STI
+DSG-DCMR;"Direction Coopération et Mobilisation des ressources";direction;DSG;DCMR
+DSG-DCMR-SCOOP;"Service Coopération";service;DSG-DCMR;Coopération
+DSG-DCMR-SMR;"Service Mobilisation des ressources";service;DSG-DCMR;SMR
+DSG-DPPB;"Direction Planification, Programmes et Budget";direction;DSG;DPPB
+DSG-DPPB-SPSE;"Service Planification et Suivi-évaluation";service;DSG-DPPB;SPSE
+DSG-DPPB-SPP;"Service Programmes et Projets";service;DSG-DPPB;SPP
+DSG-DPPB-SB;"Service Budget";service;DSG-DPPB;Budget
+DSG-DRHMG;"Direction Ressources humaines et Moyens généraux";direction;DSG;DRHMG
+DSG-DRHMG-SARH;"Service Administration des ressources humaines";service;DSG-DRHMG;SARH
+DSG-DRHMG-SDRH;"Service Développement des ressources humaines";service;DSG-DRHMG;SDRH
+DSG-DRHMG-SMG;"Service Moyens généraux";service;DSG-DRHMG;SMG
+DSG-DSI;"Direction des Systèmes d'information";direction;DSG;DSI
+DSG-DSI-SED;"Service Études et Développement";service;DSG-DSI;SED
+DSG-DSI-SEM;"Service Exploitation et Maintenance";service;DSG-DSI;SEM
+DAPPS-DAP;"Direction des Affaires politiques";direction;DAPPS;DAP
+DAPPS-DAP-SEGDH;"Service Élections, Gouvernance démocratique et Droits humains";service;DAPPS-DAP;SEGDH
+DAPPS-DAP-SMDP;"Service Médiation et Diplomatie préventive";service;DAPPS-DAP;SMDP
+DAPPS-DMARAC;"Direction MARAC et Sécurité";direction;DAPPS;DMARAC
+DAPPS-DMARAC-SOBD;"Service Observation et Banque de données";service;DAPPS-DMARAC;SOBD
+DAPPS-DMARAC-SEA;"Service Évaluation et Analyses";service;DAPPS-DMARAC;SEA
+DAPPS-DMARAC-SSEC;"Service Sécurité";service;DAPPS-DMARAC;SSEC
+DAPPS-EMR;"État-Major Régional";etat_major;DAPPS;EMR
+DAPPS-EMR-CMIL;"Composante militaire";composante;DAPPS-EMR;"C. militaire"
+DAPPS-EMR-CPG;"Composante Police/Gendarmerie";composante;DAPPS-EMR;"C. Police/Gend."
+DAPPS-EMR-CCIV;"Composante civile";composante;DAPPS-EMR;"C. civile"
+DAPPS-EMR-CAS;"Composante Appui et Soutien";composante;DAPPS-EMR;"C. Appui"
+DMCAEMF-DAEM;"Direction des Affaires économiques et monétaires";direction;DMCAEMF;DAEM
+DMCAEMF-DAEM-SPEMF;"Service Politiques économiques, monétaires et fiscales";service;DMCAEMF-DAEM;SPEMF
+DMCAEMF-DAEM-SIPSP;"Service Industrie et Promotion du secteur privé";service;DMCAEMF-DAEM;SIPSP
+DMCAEMF-DPES;"Direction des Prévisions économiques et des Statistiques";direction;DMCAEMF;DPES
+DMCAEMF-DPES-SAPE;"Service Analyses et Prévisions économiques";service;DMCAEMF-DPES;SAPE
+DMCAEMF-DPES-SGBD;"Service Gestion des bases de données";service;DMCAEMF-DPES;SGBD
+DMCAEMF-DMC;"Direction du Marché commun";direction;DMCAEMF;DMC
+DMCAEMF-DMC-SADFE;"Service Affaires douanières et Facilitation des échanges";service;DMCAEMF-DMC;SADFE
+DMCAEMF-DMC-SPCCPI;"Service Politique commerciale, Concurrence et Promotion des investissements";service;DMCAEMF-DMC;SPCCPI
+DMCAEMF-DMC-SLCD;"Service Libre circulation et Droits d'établissement";service;DMCAEMF-DMC;SLCD
+DENRADR-DERN;"Direction Environnement et Ressources naturelles";direction;DENRADR;DERN
+DENRADR-DERN-SGRN;"Service Gestion des ressources naturelles";service;DENRADR-DERN;SGRN
+DENRADR-DERN-SEB;"Service Environnement et Biodiversité";service;DENRADR-DERN;SEB
+DENRADR-DERN-SGRC;"Service Gestion des risques et catastrophes";service;DENRADR-DERN;SGRC
+DENRADR-DADR;"Direction Agriculture et Développement rural";direction;DENRADR;DADR
+DENRADR-DADR-SAAN;"Service Agriculture, Alimentation et Nutrition";service;DENRADR-DADR;SAAN
+DENRADR-DADR-SEP;"Service Élevage et Pêche";service;DENRADR-DADR;SEP
+DENRADR-DADR-SDR;"Service Développement rural";service;DENRADR-DADR;SDR
+DENRADR-CRCGRE;"Centre régional de coordination et de gestion des ressources en eau";centre_regional;DENRADR;CRCGRE
+DENRADR-CRCGRE-SGSIE;"Service Gestion du système d'information sur l'eau";service;DENRADR-CRCGRE;SGSIE
+DENRADR-CRCGRE-SPRD;"Service Politiques, Recherche et Développement";service;DENRADR-CRCGRE;SPRD
+DATI-DATT;"Direction Aménagement du territoire et Transports";direction;DATI;DATT
+DATI-DATT-SAT;"Service Aménagement du territoire";service;DATI-DATT;SAT
+DATI-DATT-STRFF;"Service Transport routier, ferroviaire et fluvial";service;DATI-DATT;STRFF
+DATI-DATT-STAM;"Service Transport aérien et maritime";service;DATI-DATT;STAM
+DATI-DPTEN;"Direction Postes, Télécommunications et Économie numérique";direction;DATI;DPTEN
+DATI-DPTEN-SPT;"Service Postes et Télécommunications";service;DATI-DPTEN;SPT
+DATI-DPTEN-SEN;"Service Économie numérique";service;DATI-DPTEN;SEN
+DATI-DENER;"Direction de l'Énergie";direction;DATI;DENER
+DATI-DENER-SRS;"Service Réglementation et Statistiques";service;DATI-DENER;SRS
+DATI-DENER-SENR;"Service Énergies nouvelles et renouvelables";service;DATI-DENER;SENR
+DPGDHS-DGPF;"Direction Genre et Promotion de la femme";direction;DPGDHS;DGPF
+DPGDHS-DGPF-SGRC;"Service Genre et Renforcement des capacités";service;DPGDHS-DGPF;SGRC-G
+DPGDHS-DGPF-SPF;"Service Promotion de la femme";service;DPGDHS-DGPF;SPF
+DPGDHS-DSAS;"Direction Santé et Affaires sociales";direction;DPGDHS;DSAS
+DPGDHS-DSAS-SS;"Service Santé";service;DPGDHS-DSAS;Santé
+DPGDHS-DSAS-SAS;"Service Affaires sociales";service;DPGDHS-DSAS;SAS
+DPGDHS-DJSE;"Direction Jeunesse, Sports et Emploi";direction;DPGDHS;DJSE
+DPGDHS-DJSE-SJS;"Service Jeunesse et Sports";service;DPGDHS-DJSE;SJS
+DPGDHS-DJSE-SE;"Service Emploi";service;DPGDHS-DJSE;Emploi
+DPGDHS-DECDT;"Direction Éducation, Culture et Développement technologique";direction;DPGDHS;DECDT
+DPGDHS-DECDT-SEDT;"Service Éducation et Développement technologique";service;DPGDHS-DECDT;SEDT
+DPGDHS-DECDT-SC;"Service Culture";service;DPGDHS-DECDT;Culture

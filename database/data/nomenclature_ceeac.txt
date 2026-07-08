@@ -1,0 +1,375 @@
+# Nomenclature Budgétaire par nature économique — Commission de la CEEAC
+# Format : "## SECTION" | "Titre N Intitulé" | "Art NN Intitulé" | "NNN Intitulé" (paragraphe) | "NNNNNN Intitulé" (rubrique)
+
+## RECETTES PAR NATURE
+Titre 1 RECETTES ORDINAIRES GLOBALISEES
+Art 70 VENTES DE PRODUITS ET SERVICES
+701 VENTES DE PRODUITS
+701000 Ventes de produits
+702 VENTES DE PRESTATIONS DE SERVICES
+702000 Ventes de prestations de services
+703 VARIATION DE STOCKS DE PRODUITS ET SERVICES
+703000 Variation de stocks de produits et services
+Art 72 CONTRIBUTIONS STATUTAIRES & APPUIS BUDGETAIRES
+721 CONTRIBUTIONS ETATS MEMBRES CCI
+721010 République d'Angola
+721020 République du Burundi
+721030 République du Cameroun
+721040 République Centrafricaine
+721050 République Populaire du Congo
+721060 République Démocratique du Congo
+721070 République Gabonaise
+721080 République de Guinée Equatoriale
+721090 République Rwandaise
+721100 République Démocratique de Sao Tomé et Principe
+721110 République du Tchad
+722 DROITS ET FRAIS ADMINISTRATIFS
+722000 Droits et frais administratifs
+723 AMENDES, PÉNALITÉS ET CONDAMNATIONS PÉCUNIAIRES
+723000 Amendes, pénalités et condamnations pécuniaires
+725 COTISATIONS DE SÉCURITÉ SOCIALE
+725000 Cotisations de sécurité sociale
+729 APPUIS BUDGÉTAIRES ET AUTRES RECETTES
+729100 Appui budgétaire Multilatéral
+729200 Appui budgétaire Bilatéral et Gouvernements Etrangers (GE)
+729400 Appui budgétaire Communautés Economiques régionales (CER)
+729500 Autres recettes et contributions diverses
+Art 77 PRODUITS FINANCIERS
+771 INTÉRÊTS DES PRÊTS
+771000 Intérêts des prêts
+772 INTÉRÊTS SUR LES DÉPÔTS À TERME
+772000 Intérêts sur les dépôts à terme
+774 INTÉRÊTS SUR TITRES DE PLACEMENT
+774000 Intérêts sur titres de placement
+776 GAINS DE CHANGE
+776000 Gains de change
+Titre 2 RECETTES EXTRAORDINAIRES GLOBALISEES
+Art 73 TRANSFERTS RECUS D'AUTRES BUDGETS DE LA COMMUNAUTE
+731 TRANSFERTS REÇUS DU BUDGET GÉNÉRAL
+732 TRANSFERTS REÇUS DES BUDGETS ANNEXES ET DES COMPTES SPÉCIAUX
+732100 Transferts reçus des budgets annexes
+732200 Transferts reçus des comptes spéciaux
+Art 74 DONS PROJETS/PROGRAMMES, SUBVENTIONS, LEGS ET FONDS DE CONCOURS
+741 DONS PROJETS/PROGRAMMES
+741100 Don projets/programmes Etats membres
+741200 Don projets/programmes Multilatéral
+741300 Don projets/programmes Bilatéral
+741400 Don projets/programmes des organismes Africains
+741500 Dons des organismes privés
+742 SUBVENTIONS D'EXPLOITATION
+742100 Subventions Etats membres
+742200 Subventions PTF Multilatéral
+742300 Subventions PTF Bilatéral
+742400 Subventions des organismes Africains
+742500 Subventions autres organismes
+743 FONDS DE CONCOURS
+743100 Fonds de concours Etats membres
+743200 Fonds de concours PTF Multilatéral
+743300 Fonds de concours PTF Bilatéral
+743400 Fonds de concours des organismes Africains
+743500 Fonds de concours autres organismes
+749 AUTRES DONS ET LEGS
+749000 Autres dons et legs
+Art 75 PRODUITS EXCEPTIONNELS
+751 REMISES ET ANNULATIONS DE DETTES
+751000 Remises et annulations de dettes
+752 RESTITUTIONS À L'AGENCE COMPTABLE DE SOMMES INDÛMENT PAYÉES
+752000 Restitutions à l'agence comptable des sommes indûment payées
+753 CONTRIBUTIONS SPÉCIALES DES ETATS MEMBRES ET SUBVENTIONS DIVERSES
+753000 Contributions spéciales des Etats membres et subventions diverses
+754 PRODUITS DE CESSIONS D'IMMOBILISATIONS
+754000 Produits de cession d'immobilisations
+759 AUTRES RECETTES EXCEPTIONNELLES
+759000 Autres recettes exceptionnelles
+Art 14 SUBVENTIONS D'INVESTISSEMENT RECUES
+141 SUBVENTIONS D'INVESTISSEMENT
+141100 Subventions des Etats membres
+141200 Subventions des Partenaires Techniques et Financiers
+141300 Subventions autres organismes et institutions
+141800 Autres Subventions d'investissement
+Titre 3 RECETTES EXTRAORDINAIRES FLECHEES
+Art 74 DONS PROJETS/PROGRAMMES, SUBVENTIONS, LEGS ET FONDS DE CONCOURS
+741 DONS PROJETS/PROGRAMMES
+741100 Don projets/programmes Etats membres
+741200 Don projets/programmes Multilatéral
+741300 Don projets/programmes Bilatéral
+741400 Don projets/programmes des organismes Africains
+741500 Dons des organismes privés
+742 SUBVENTIONS D'EXPLOITATION
+742100 Subventions Etats membres
+742200 Subventions PTF Multilatéral
+742300 Subventions PTF Bilatéral
+742400 Subventions des organismes Africains
+742500 Subventions autres organismes
+743 FONDS DE CONCOURS
+743100 Fonds de concours Etats membres
+743200 Fonds de concours PTF Multilatéral
+743300 Fonds de concours PTF Bilatéral
+743400 Fonds de concours des organismes Africains
+743500 Fonds de concours autres organismes
+749 AUTRES DONS ET LEGS
+749000 Autres dons et legs
+Art 10 RESSOURCES PERMANENTES, FINANCEMENT DE L'ACTIF
+101 BIENS REMIS A DISPOSITION DE LA COMMUNAUTE
+101100 Dotation initiale des Etats membres
+101200 Dotation initiale des Partenaires Techniques et Financiers
+101300 Dotation initiale autres organismes et institutions
+101400 Dotation complémentaire des Etats membres
+101500 Dotation complémentaire des Partenaires Techniques et Financiers
+101600 Dotation complémentaire autres organismes et institutions
+101800 Autres dotations
+105 ECARTS DE RÉÉVALUATION
+105100 Ecarts de réévaluation sur les immobilisations incorporelles
+105200 Ecarts de réévaluation sur les immobilisations corporelles
+Art 14 SUBVENTIONS D'INVESTISSEMENT RECUES
+141 SUBVENTIONS D'INVESTISSEMENT
+141100 Subventions des Etats membres
+141200 Subventions des Partenaires Techniques et Financiers
+141300 Subventions autres organismes et institutions
+141800 Autres Subventions d'investissement
+
+## DEPENSES PAR NATURE
+Titre 1 DEPENSES DE PERSONNEL
+Art 66 CHARGES DE PERSONNEL
+661 TRAITEMENTS ET SALAIRES
+661000 Traitements et salaires
+663 PRIMES ET INDEMNITÉS
+663000 Primes et indemnités
+664 COTISATIONS SOCIALES
+664000 Cotisations sociales
+665 AVANTAGES EN NATURE AU PERSONNEL
+665000 Avantages en nature au personnel
+666 PRESTATIONS SOCIALES
+666000 Prestations sociales
+669 AUTRES DÉPENSES DE PERSONNEL
+669000 Autres dépenses de personnel
+Titre 2 DEPENSES DE FONCTIONNEMENT
+Art 67 INTERETS ET FRAIS FINANCIERS
+671 INTÉRÊTS ET FRAIS FINANCIERS SUR LA DETTE
+671000 Intérêts et frais financiers sur la dette
+672 PERTES SUR CESSIONS DE TITRES DE PLACEMENT
+672000 Pertes sur cessions de titres de placement
+676 PERTES DE CHANGE
+676000 Pertes de change
+679 AUTRES INTÉRÊTS ET FRAIS FINANCIERS
+679000 Autres intérêts et frais financiers
+Art 60 ACHATS DE BIENS
+601 MATIÈRES, MATÉRIEL ET FOURNITURES
+601100 Fournitures de bureau
+601200 Fournitures et consommables informatiques
+601300 Carburant et lubrifiant
+601400 Produits, outillages et petits matériels d'entretien
+603 VARIATIONS DES STOCKS DE BIENS FONGIBLES ACHETÉS
+603000 Variations des stocks de biens fongibles achetés
+605 EAU, ÉLECTRICITÉ, GAZ ET AUTRES SOURCES D'ÉNERGIE
+605000 Eau, électricité, gaz et autres sources d'énergie
+606 MATÉRIEL ET FOURNITURES SPÉCIFIQUES
+606000 Matériel et fournitures spécifiques
+609 AUTRES ACHATS DE BIENS
+609000 Autres achats de biens
+Art 61 ACHATS DE SERVICES
+611 FRAIS DE TRANSPORT ET DE MISSION
+611100 Transport du personnel et des plis
+611200 Voyages et déplacements
+611300 Frais de missions
+612 LOYERS ET CHARGES LOCATIVES
+612100 Location des terrains
+612200 Location des bâtiments
+612300 Locations de matériels et outillages
+614 ENTRETIEN ET MAINTENANCE
+614100 Entretien et réparations des biens immobiliers
+614200 Entretien et réparations de matériels et mobiliers
+614300 Maintenance
+614400 Service extérieur de gardiennage et de nettoyage
+615 ASSURANCES
+615000 Assurances
+617 FRAIS DE RELATIONS PUBLIQUES
+617100 Frais de réception et de représentation
+617200 Annonces, insertions et publications
+617300 Catalogues, imprimés publicitaires et traductions
+617400 Frais de séminaires et ateliers
+617500 Fêtes et cérémonies
+617600 Documentations générales et techniques
+618 DEPENSES DE COMMUNICATIONS
+618100 Frais de téléphone et télécopie
+618200 Internet et site web
+618300 Frais de poste et télécommunication
+Art 62 AUTRES SERVICES
+621 FRAIS BANCAIRES
+621000 Frais bancaires banque centrale
+621100 Frais bancaires comptes postaux
+621200 Frais bancaires banques commerciales
+622 REMUNERATIONS D'INTERMEDIAIRES ET DE CONSEILS
+622100 Honoraires et Etudes et prestations de services
+622200 Frais d'actes et de contentieux
+623 FRAIS DE RECRUTEMENT ET FORMATION DU PERSONNEL
+623100 Frais de recrutement du personnel
+623200 Frais de formation du personnel
+623300 Frais de déménagement
+624 REDEVANCES POUR BREVETS, LICENCES ET LOGICIELS
+624000 Redevances pour brevets, licences et logiciels
+629 AUTRES ACQUISITIONS DE SERVICES
+629000 Autres acquisitions de services
+Art 65 CHARGES EXCEPTIONNELLES
+651 ANNULATIONS DE PRODUITS CONSTATÉS AU COURS DES ANNÉES ANTÉRIEURES
+651000 Annulations de produits constatés au cours des années antérieures
+652 CONDAMNATIONS ET TRANSACTIONS
+652000 Condamnations et transactions
+653 JETONS DE PRÉSENCE
+653000 Jetons de présence aux différentes assises
+654 VALEURS COMPTABLES DES IMMOBILISATIONS CÉDÉES, MISES AU REBUT OU ADMISES EN NON-VALEUR
+654000 Valeurs comptables des immobilisations cédées, mises au rebut ou en non-valeur
+659 AUTRES CHARGES EXCEPTIONNELLES
+659000 Autres charges exceptionnelles
+Titre 3 DEPENSES D'INTERVENTION
+Art 63 SUBVENTIONS VERSEES
+632 SUBVENTIONS AUX ENTITÉS PUBLIQUES
+632000 Subventions aux administrations publiques
+632100 Subventions aux collectivités locales
+633 SUBVENTIONS AUX ENTREPRISES PRIVÉES ET ORGANISATIONS DE LA SOCIÉTÉ CIVILE (OSC)
+633100 Subventions aux entreprises privées
+633200 Subventions aux Organisations de la Société Civile (OSC)
+634 SUBVENTIONS AUX INSTITUTIONS FINANCIÈRES
+634000 Subventions aux institutions financières
+639 SUBVENTIONS À D'AUTRES CATÉGORIES DE BÉNÉFICIAIRES
+639000 Subventions à d'autres catégories de bénéficiaires
+Art 64 TRANSFERTS VERSES
+641 TRANSFERTS AUX INSTITUTIONS DE LA COMMUNAUTÉ
+641100 Transferts au Parlement de la Communauté
+641200 Transferts à la Cour de Justice de la Communauté
+641300 Transferts à la Cour des Comptes de la Communauté
+641400 Transferts aux Institutions spécialisées
+641500 Transferts aux Institutions financières
+644 TRANSFERTS AUX BUREAUX DE LIAISON DE LA CEEAC
+644000 Transferts aux bureaux de liaison de la CEEAC
+645 TRANSFERTS AUX CER DU CONTINENT ET CONTRIBUTIONS AUX ORGANISATIONS INTERNATIONALES
+645000 Transferts aux CER du Continent Africain
+645100 Contributions aux organisations internationales
+647 TRANSFERTS AUX COMPTES SPÉCIAUX
+647000 Transferts aux comptes spéciaux
+648 PENSIONS DE RETRAITES DES FONCTIONNAIRES ET AUTRES AGENTS DE LA COMMUNAUTÉ
+648000 Pensions de retraites des fonctionnaires et autres agents de la Communauté
+649 AUTRES TRANSFERTS
+649000 Autres transferts
+Titre 4 DEPENSES D'INVESTISSEMENTS ET D'EQUIPEMENTS
+Art 21 IMMOBILISATIONS INCORPORELLES
+211 FRAIS DE RECHERCHE ET DE DÉVELOPPEMENT
+211000 Frais de recherche et développement
+212 BREVETS, MARQUES DE FABRIQUE, DROITS D'AUTEUR
+212000 Brevets, marques de fabrique, droits d'auteur
+213 CONCEPTIONS DE SYSTÈMES D'ORGANISATION - PROGICIELS
+213000 Conceptions de systèmes d'organisation - progiciels
+214 DROITS D'EXPLOITATION FONDS DE COMMERCE
+214000 Droits d'exploitation de fonds de commerce
+219 AUTRES DROITS ET VALEURS INCORPORELS
+219000 Autres droits et valeurs incorporels
+Art 22 ACQUISITIONS ET AMENAGEMENTS DES SOLS ET SOUS-SOLS
+221 TERRAINS
+221000 Terrains
+222 SOUS-SOLS, GISEMENTS ET CARRIÈRES
+222000 Sous-sols, gisements et carrières
+223 PLANTATION ET FORÊTS
+223000 Plantations et forêts
+224 PLANS D'EAU
+224000 Plans d'eau
+Art 23 ACQUISITIONS, CONSTRUCTIONS ET GROSSES REPARATIONS DES IMMEUBLES
+231 BÂTIMENTS ADMINISTRATIFS À USAGE DE BUREAU
+231000 Bâtiments administratifs à usage de bureau
+232 BÂTIMENTS ADMINISTRATIFS À USAGE DE LOGEMENT
+232000 Bâtiments administratifs à usage de logement
+233 BÂTIMENTS ADMINISTRATIFS À USAGE TECHNIQUE
+233000 Bâtiments administratifs à usage technique
+234 OUVRAGES
+234000 Ouvrages
+235 INFRASTRUCTURES
+235000 Infrastructures
+236 RÉSEAUX INFORMATIQUES
+236000 Réseaux informatiques
+239 BÂTIMENTS, AMÉNAGEMENT, AGENCEMENTS ET INSTALLATIONS EN COURS
+239100 Bâtiments en cours
+239200 Ouvrages en cours
+239300 Infrastructures en cours
+239400 Réseaux informatiques en cours
+Art 24 ACQUISITIONS ET GROSSES REPARATIONS DU MATERIEL ET MOBILIER
+241 MOBILIER ET MATÉRIEL DE LOGEMENT ET DE BUREAU
+241000 Mobilier et matériel de logement et de bureau
+242 MATÉRIEL INFORMATIQUE DE BUREAU
+242000 Matériel informatique de bureau
+243 MATÉRIEL DE TRANSPORT DE SERVICE ET DE FONCTION
+243000 Matériel de transport de service et de fonction
+244 MATÉRIEL ET OUTILLAGE TECHNIQUES
+244000 Matériel et outillage techniques
+245 MATÉRIEL DE TRANSPORT EN COMMUN ET DE MARCHANDISES
+245000 Matériel de transport en commun et de marchandises
+246 OBJETS DE VALEUR - COLLECTIONS - ŒUVRES D'ART
+246000 Objets de valeur - collections - œuvres d'art
+247 STOCKS STRATÉGIQUES OU D'URGENCE
+247000 Stocks stratégiques ou d'urgence
+248 CHEPTEL
+248000 Cheptel
+Art 25 EQUIPEMENTS MILITAIRES
+251 BASES MILITAIRES
+251000 Bases militaires
+252 OUVRAGES ET INFRASTRUCTURES MILITAIRES
+252000 Ouvrages et infrastructures militaires
+253 MOBILIERS, MATÉRIELS MILITAIRES ET ÉQUIPEMENTS
+253000 Mobiliers, matériels militaires et équipements
+Art 26 PRISES DE PARTICIPATIONS ET CAUTIONNEMENTS
+261 PRISES DE PARTICIPATION À L'INTÉRIEUR DE LA COMMUNAUTÉ
+261000 Prises de participation à l'intérieur de la communauté
+262 PRISES DE PARTICIPATION À L'EXTÉRIEUR DE LA COMMUNAUTÉ
+262000 Prises de participation à l'extérieur de la communauté
+
+## RESSOURCES POUR FINANCEMENT DU SOLDE BUDGETAIRE
+Art 15 EMPRUNTS PROJETS
+151 EMPRUNTS PROJETS
+151100 Emprunts projets des Etats membres
+151200 Emprunts projets des Partenaires Techniques et Financiers
+151300 Emprunts projets autres organismes et institutions
+Art 16 EMPRUNTS PROGRAMMES
+161 EMPRUNTS PROGRAMMES
+161100 Emprunts programmes des Etats membres
+161200 Emprunts programmes des Partenaires Techniques et Financiers
+161300 Emprunts programmes autres organismes et institutions
+Art 17 AUTRES EMPRUNTS
+171 AUTRES EMPRUNTS
+171100 Autres emprunts auprès des Etats membres
+171200 Autres emprunts auprès des Partenaires Techniques et Financiers
+171300 Autres emprunts auprès des autres organismes et institutions
+Art 26 REMBOURSEMENT PRISES DE PARTICIPATIONS ET CAUTIONNEMENTS
+264 REMBOURSEMENT DE CAUTIONNEMENTS
+264000 Remboursement de cautionnements
+Art 27 REMBOURSEMENT DES PRETS ET AVANCES
+271 REMBOURSEMENT DES AVANCES ET PRÊTS AUX PERSONNELS DE LA COMMUNAUTÉ
+271000 Remboursements Avances et prêts aux personnels de la communauté
+272 REMBOURSEMENT DES PRÊTS AUX ORGANES ET INSTITUTIONS SPÉCIALISÉES DE LA COMMUNAUTÉ
+272000 Remboursement des Prêts aux organes et institutions spécialisées de la communauté
+275 REMBOURSEMENT AUTRES PRÊTS INTÉRIEURS
+275000 Remboursement Autres prêts intérieurs
+
+## BESOINS DE FINANCEMENT
+Art 15 REMBOURSEMENT DES EMPRUNTS PROJETS
+151 REMBOURSEMENT DES EMPRUNTS PROJETS
+151100 Remboursement des Emprunts projets des Etats membres
+151200 Remboursement des Emprunts projets des Partenaires Techniques et Financiers
+151300 Remboursement des Emprunts projets autres organismes et institutions
+Art 16 REMBOURSEMENT DES EMPRUNTS PROGRAMMES
+161 REMBOURSEMENT DES EMPRUNTS PROGRAMMES
+161100 Remboursement des Emprunts programmes des Etats membres
+161200 Remboursement des Emprunts programmes des Partenaires Techniques et Financiers
+161300 Remboursement des Emprunts programmes autres organismes et institutions
+Art 17 REMBOURSEMENT DES AUTRES EMPRUNTS
+171 REMBOURSEMENT DES AUTRES EMPRUNTS
+171100 Remboursement des Autres emprunts auprès des Etats membres
+171200 Remboursement des Autres emprunts auprès des Partenaires Techniques et Financiers
+171300 Remboursement des Autres emprunts auprès des autres organismes et institutions
+Art 26 PRISES DE PARTICIPATIONS ET CAUTIONNEMENTS
+264 DEPOT DE CAUTIONNEMENTS
+264000 Dépôt de cautionnements
+Art 27 PRETS ET AVANCES
+271 AVANCES ET PRÊTS AUX PERSONNELS DE LA COMMUNAUTÉ
+271000 Avances et prêts aux personnels de la communauté
+272 PRÊTS AUX ORGANES ET INSTITUTIONS SPÉCIALISÉES DE LA COMMUNAUTÉ
+272000 Prêts aux organes et institutions spécialisées de la communauté
+275 AUTRES PRÊTS INTÉRIEURS
+275000 Autres prêts intérieurs

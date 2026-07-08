@@ -1,0 +1,5 @@
+@extends('layouts.error')
+@section('title', 'Erreur interne')
+@section('code', '500')
+@section('heading', 'Une erreur est survenue')
+@section('message', "Un incident technique empêche l'affichage de cette page. Nos équipes ont été informées. Merci de réessayer dans quelques instants ou de contacter le support de la DSI si le problème persiste.")

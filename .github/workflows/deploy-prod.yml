@@ -1,0 +1,38 @@
+name: Deploy Production
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Environnement cible'
+        required: true
+        default: 'production'
+        type: choice
+        options:
+          - production
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_sqlite, mbstring
+
+      - name: Validate tests before deploy
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+          composer install --no-interaction
+          php artisan test
+
+      - name: Deploy reminder
+        run: |
+          echo "Exécutez sur le serveur cible :"
+          echo "  ./scripts/deploy-prod.sh"
+          echo "Vérifiez gesbudep:health et /api/v1/health après déploiement."

@@ -1,0 +1,224 @@
+openapi: 3.0.3
+info:
+  title: GESBUDEP API
+  description: API REST — Gestion de la Chaîne de la Dépense (CEEAC)
+  version: 1.0.0
+servers:
+  - url: /api/v1
+    description: API v1
+paths:
+  /health:
+    get:
+      summary: Santé de l'application
+      tags: [Système]
+      responses:
+        '200':
+          description: OK
+  /auth/login:
+    post:
+      summary: Authentification (token Sanctum)
+      tags: [Auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email: { type: string, format: email }
+                password: { type: string }
+                device_name: { type: string }
+                mfa_code: { type: string, description: "Code TOTP si MFA activée" }
+      responses:
+        '200':
+          description: Token Bearer
+        '403':
+          description: MFA requis (mfa_required=true)
+  /exercises:
+    get:
+      summary: Liste des exercices
+      tags: [Exercices]
+      security: [{ bearerAuth: [] }]
+  /needs/{id}:
+    get:
+      summary: Détail d'un besoin
+      tags: [Dépense]
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string, format: uuid }
+  /commitments/{id}:
+    get:
+      summary: Détail d'un engagement
+      tags: [Dépense]
+      security: [{ bearerAuth: [] }]
+  /liquidations:
+    get:
+      summary: Liste des liquidations
+      tags: [Dépense]
+      security: [{ bearerAuth: [] }]
+  /payment-orders:
+    get:
+      summary: Liste des ordonnancements
+      tags: [Dépense]
+      security: [{ bearerAuth: [] }]
+  /webhooks/{provider}:
+    post:
+      summary: Réception webhook externe (banque traite les transactions)
+      tags: [Intégrations]
+      parameters:
+        - name: provider
+          in: path
+          required: true
+          schema: { type: string, example: bank }
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                transactions:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      bank_reference: { type: string }
+                      amount: { type: number }
+      responses:
+        '200':
+          description: Webhook traité
+  /analytics/summary:
+    get:
+      summary: Synthèse analytique BI
+      tags: [Analytique]
+      security: [{ bearerAuth: [] }]
+      responses:
+        '200':
+          description: KPIs, tendances, goulots
+  /analytics/trends:
+    get:
+      summary: Tendances détaillées BI
+      tags: [Analytique]
+      security: [{ bearerAuth: [] }]
+  /push/subscribe:
+    post:
+      summary: Enregistrer un abonnement push (API mobile)
+      tags: [Notifications]
+      security: [{ bearerAuth: [] }]
+  /auth/me:
+    get:
+      summary: Profil utilisateur courant
+      tags: [Auth]
+      security: [{ bearerAuth: [] }]
+      responses:
+        '200':
+          description: Utilisateur
+  /auth/logout:
+    post:
+      summary: Révoquer le token courant
+      tags: [Auth]
+      security: [{ bearerAuth: [] }]
+  /exercises/current:
+    get:
+      summary: Exercice courant
+      tags: [Exercices]
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - name: X-Exercise-Id
+          in: header
+          schema: { type: string, format: uuid }
+  /budget/summary:
+    get:
+      summary: Synthèse budgétaire
+      tags: [Budget]
+      security: [{ bearerAuth: [] }]
+  /budget/lines:
+    get:
+      summary: Lignes budgétaires avec soldes
+      tags: [Budget]
+      security: [{ bearerAuth: [] }]
+  /needs:
+    get:
+      summary: Liste des expressions de besoin
+      tags: [Dépense]
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - name: status
+          in: query
+          schema: { type: string }
+    post:
+      summary: Créer une expression de besoin
+      tags: [Dépense]
+      security: [{ bearerAuth: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [subject, need_type, priority, organization_unit_id, budget_line_id, lines]
+              properties:
+                subject: { type: string }
+                need_type: { type: string, enum: [goods, services, works, training] }
+                priority: { type: string, enum: [low, medium, high, critical] }
+                organization_unit_id: { type: string, format: uuid }
+                budget_line_id: { type: string, format: uuid }
+                justification: { type: string }
+                lines:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      description: { type: string }
+                      item_type: { type: string }
+                      quantity: { type: number }
+                      unit_price: { type: number }
+      responses:
+        '201':
+          description: Besoin créé
+  /payments:
+    get:
+      summary: Liste des paiements
+      tags: [Dépense]
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - name: status
+          in: query
+          schema: { type: string, enum: [executed, reconciled, pending] }
+      responses:
+        '200':
+          description: Liste paginée
+  /commitments:
+    get:
+      summary: Liste des engagements
+      tags: [Dépense]
+      security: [{ bearerAuth: [] }]
+  /reports:
+    get:
+      summary: Catalogue des rapports
+      tags: [Reporting]
+      security: [{ bearerAuth: [] }]
+  /reports/{code}:
+    get:
+      summary: Générer un rapport (JSON)
+      tags: [Reporting]
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - name: code
+          in: path
+          required: true
+          schema: { type: string, example: RPT-BUD-01 }
+  /audit-logs:
+    get:
+      summary: Journal d'audit
+      tags: [Audit]
+      security: [{ bearerAuth: [] }]
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: Sanctum

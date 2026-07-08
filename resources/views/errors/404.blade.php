@@ -1,0 +1,5 @@
+@extends('layouts.error')
+@section('title', 'Page introuvable')
+@section('code', '404')
+@section('heading', 'Page introuvable')
+@section('message', "La page que vous recherchez n'existe pas ou a été déplacée. Vérifiez l'adresse saisie ou revenez à l'accueil.")

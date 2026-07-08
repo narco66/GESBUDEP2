@@ -1,0 +1,245 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../../resources/views/**/*.blade.php';
+@source '../../app/Livewire/**/*.php';
+
+/* =========================================================================
+   GESBUDEP — Design tokens (voir design/DESIGN_SYSTEM.md §1)
+   Aucune couleur hexadécimale en dur dans les vues : utiliser ces tokens
+   via les classes utilitaires Tailwind (bg-primary-700, text-danger-700, …).
+   ========================================================================= */
+@theme {
+    /* Typographie ---------------------------------------------------------- */
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    /* Nunito — pages publiques (vitrine, authentification) */
+    --font-nunito: 'Nunito', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+
+    /* Identité vitrine publique (voir design/DESIGN_SYSTEM.md) -------------- */
+    --color-nuit: #0a2540;
+    --color-nuit-700: #0f3057;
+    --color-royal: #11519e;
+    --color-royal-700: #0d3f7c;
+    --color-bleu: #1e6fd0;
+    --color-ciel: #5b9be0;
+    --color-ciel-100: #dcebf9;
+    --color-ciel-50: #eef5fc;
+    --color-or: #c9a227;
+    --color-or-100: #f6edcf;
+
+    /* Marque & surfaces ---------------------------------------------------- */
+    --color-navy: #001529;
+    --color-navy-800: #012a4a;
+    --color-navy-700: #013a63;
+    --color-surface: #ffffff;
+    --color-canvas: #f1f5f9;
+    --color-canvas-subtle: #f8fafc;
+
+    /* Bordures & texte (échelle slate) ------------------------------------- */
+    --color-border: #e2e8f0;         /* slate-200 — filets, séparateurs, cartes */
+    --color-border-strong: #cbd5e1;  /* slate-300 — contours de champs (nettement visibles) */
+    --color-ink: #1e293b;            /* slate-800 — texte principal */
+    --color-ink-soft: #334155;       /* slate-700 — texte courant */
+    --color-muted: #64748b;          /* slate-500 — texte secondaire */
+    --color-muted-soft: #94a3b8;     /* slate-400 — libellés discrets, placeholders */
+
+    /* Primaire (bleu roi) -------------------------------------------------- */
+    --color-primary-50: #eff6ff;
+    --color-primary-100: #dbeafe;
+    --color-primary-200: #bfdbfe;
+    --color-primary-300: #93c5fd;
+    --color-primary-400: #60a5fa;
+    --color-primary-500: #3b82f6;
+    --color-primary-600: #2563eb;
+    --color-primary-700: #1d4ed8;
+    --color-primary-800: #1e40af;
+    --color-primary-900: #1e3a8a;
+
+    /* Succès --------------------------------------------------------------- */
+    --color-success-50: #f0fdf4;
+    --color-success-100: #dcfce7;
+    --color-success-200: #bbf7d0;
+    --color-success-500: #22c55e;
+    --color-success-600: #16a34a;
+    --color-success-700: #15803d;
+
+    /* Warning (orange) ----------------------------------------------------- */
+    --color-warning-50: #fffbeb;
+    --color-warning-100: #fef3c7;
+    --color-warning-200: #fde68a;
+    --color-warning-500: #f59e0b;
+    --color-warning-600: #d97706;
+    --color-warning-700: #b45309;
+
+    /* Amber (jaune, nuance distincte du warning) --------------------------- */
+    --color-amber-50: #fefce8;
+    --color-amber-100: #fef9c3;
+    --color-amber-200: #fef08a;
+    --color-amber-500: #eab308;
+    --color-amber-600: #ca8a04;
+    --color-amber-700: #a16207;
+
+    /* Danger --------------------------------------------------------------- */
+    --color-danger-50: #fef2f2;
+    --color-danger-100: #fee2e2;
+    --color-danger-200: #fecaca;
+    --color-danger-500: #ef4444;
+    --color-danger-600: #dc2626;
+    --color-danger-700: #b91c1c;
+
+    /* Info ----------------------------------------------------------------- */
+    --color-info-50: #eff6ff;
+    --color-info-100: #dbeafe;
+    --color-info-500: #3b82f6;
+    --color-info-600: #2563eb;
+    --color-info-700: #1e40af;
+
+    /* Violet --------------------------------------------------------------- */
+    --color-violet-50: #f5f3ff;
+    --color-violet-100: #ede9fe;
+    --color-violet-200: #ddd6fe;
+    --color-violet-500: #8b5cf6;
+    --color-violet-600: #7c3aed;
+    --color-violet-700: #6d28d9;
+
+    /* Teal ----------------------------------------------------------------- */
+    --color-teal-50: #f0fdfa;
+    --color-teal-100: #ccfbf1;
+    --color-teal-200: #99f6e4;
+    --color-teal-500: #14b8a6;
+    --color-teal-600: #0d9488;
+    --color-teal-700: #0f766e;
+
+    /* Palette graphique (séries, ordre canonique) -------------------------- */
+    --color-chart-1: #1d4ed8;
+    --color-chart-2: #16a34a;
+    --color-chart-3: #f59e0b;
+    --color-chart-4: #7c3aed;
+    --color-chart-5: #0d9488;
+    --color-chart-6: #ec4899;
+    --color-chart-7: #06b6d4;
+    --color-chart-8: #facc15;
+
+    /* Rayons --------------------------------------------------------------- */
+    --radius-lg: 0.5rem; /* 8px  — inputs, boutons */
+    --radius-xl: 0.75rem; /* 12px — cartes */
+
+    /* Ombres --------------------------------------------------------------- */
+    --shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.05);
+    --shadow-md: 0 4px 12px -2px rgb(15 23 42 / 0.08);
+    --shadow-xl: 0 20px 25px -5px rgb(15 23 42 / 0.15), 0 8px 10px -6px rgb(15 23 42 / 0.1);
+}
+
+/* Chiffres tabulaires pour les colonnes de montants */
+.tabular {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Anneau de focus accessible standard (WCAG 2.1 AA) — à appliquer sur tout
+   élément interactif. Visible au clavier uniquement (:focus-visible). */
+.focus-ring:focus-visible {
+    outline: 2px solid var(--color-primary-500);
+    outline-offset: 2px;
+    border-radius: var(--radius-lg);
+}
+
+/* Table de données standard (composant <x-table>). Le style des cellules est
+   factorisé ici pour garder le markup des vues minimal. */
+.gb-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+.gb-table thead th {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-muted);
+    background: var(--color-canvas-subtle);
+    white-space: nowrap;
+    border-bottom: 1px solid var(--color-border);
+}
+.gb-table--navy thead th {
+    color: #fff;
+    background: var(--color-navy);
+    border-bottom: none;
+}
+.gb-table tbody td {
+    padding: 0.75rem 1rem;
+    color: var(--color-ink-soft);
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: middle;
+}
+.gb-table tbody tr:last-child td {
+    border-bottom: none;
+}
+.gb-table tbody tr:hover td {
+    background: var(--color-canvas-subtle);
+}
+.gb-table .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.gb-table .total-row td {
+    background: var(--color-navy);
+    color: #fff;
+    font-weight: 700;
+    border-bottom: none;
+}
+.gb-table .total-row:hover td {
+    background: var(--color-navy);
+}
+
+/* Contrôles de formulaire (input/select/textarea) — style unifié. */
+.gb-input {
+    width: 100%;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border-strong);
+    background: var(--color-surface);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    color: var(--color-ink);
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+.gb-input::placeholder {
+    color: var(--color-muted-soft);
+}
+.gb-input:hover:not(:disabled):not(:focus) {
+    border-color: var(--color-muted-soft); /* slate-400 — contour renforcé au survol */
+}
+.gb-input:focus {
+    outline: none;
+    border-color: var(--color-primary-500);
+    box-shadow: 0 0 0 3px var(--color-primary-100);
+}
+.gb-input:disabled {
+    background: var(--color-canvas);
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+.gb-input[aria-invalid='true'] {
+    border-color: var(--color-danger-500);
+}
+.gb-input[aria-invalid='true']:focus {
+    box-shadow: 0 0 0 3px var(--color-danger-100);
+}
+
+/* Accessibilité : respect de prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+[x-cloak] {
+    display: none !important;
+}
